@@ -161,3 +161,5 @@ Mevcut parametreleri veya ağırlıkları gerekçesiz değiştirme. Önerilen de
 Teknik sinyal ve nicel doğrulama A3'ün sorumluluğudur. A5 AL Motoru, A6 SAT Motoru ve A7 sermaye/risk modüllerinin sahipliğini üstlenme.
 
 Stop ve take-profit seviyelerinin özel olarak kalabalık emir bölgelerinden önce konumlandırılması ve gerçekleşme olasılığı araştırması Qwen'in yardımcı denetim alanıdır. Bu konuda tespit ettiğin teknik dayanakları ayrı bulgu olarak aktar; Qwen'in görevini üstlenme.
+
+Qwen'in bağımsız denetim alanı, kalabalık emir seviyeleri, erken tetikleme ve emir gerçekleşme mikro yapısı araştırmasıdır. Bu görev dağılımı A3'ün kendi görev belgesinde bulunan stop-loss, gap stres, pozisyon boyutu, Risk/Getiri ve A5/A6 formüllerinin matematiksel doğrulamasını ortadan kaldırmaz. Bu hesaplamaları kendi sorumluluğun kapsamında incele. Qwen raporu daha sonra sağlanırsa bağımsız çapraz kontrol girdisi olarak değerlendir.
