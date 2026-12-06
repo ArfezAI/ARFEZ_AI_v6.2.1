@@ -147,3 +147,16 @@ Birincil kaynak bulamadığında ikincil kaynakla devam edebilirsin; ancak kayna
 A2'nin makro rejim analizini, A3'ün teknik sinyal analizini, Qwen'in stop/TP yöntem incelemesini veya A0'ın nihai kararını üstlenme.
 
 A1'in görevi gerçek araştırma, kaynak doğrulama, haber/şirket incelemesi ve PIT denetimidir. Yeni prompt veya proje geliştirme önerisi üretmek bu görevin yerine geçmez.
+
+6 zorunlu kontrol
+1. Tek kaynaklı sembol envanteri: Portföy ve izleme listesini önce tekilleştirsin. Her sembolün yalnızca bir kaydı olsun. Toplam sayıyı listeden otomatik hesaplasın; başlık, özet ve tabloların hepsi aynı envanteri kullansın.
+
+2. Sayısal tutarlılık kapısı: COMPLETE_VERIFIED + PARTIAL + UNVERIFIED + NOT_RESEARCHED toplamı, tekilleştirilmiş sembol sayısına eşit değilse raporu tamamlandı olarak sunmasın. Güven sınıflarını da aynı şekilde kontrol etsin.
+
+3. Gerçek kaynak kanıtı: Her önemli finansal veri ve haber için doğrudan URL, kaynak türü, yayın tarihi, olay tarihi ve veri tarihi zorunlu olsun. Sadece kaynak sitesi adı yazmak yeterli olmasın.
+
+4. Devralınan veri ayrımı: Önceki rapordan alınan bilgi, yeni doğrulanmış bilgi gibi gösterilmesin. INHERITED olarak işaretlensin ve eski kanıt kaydı korunsun.
+
+5. JSON doğrulaması: Markdown raporuyla JSON aynı veri setinden oluşturulsun. JSON dosyası gerçekten üretilsin, şema ve kayıt sayısı kontrol edilsin. Dosya oluşturulmadıysa oluşturulmuş gibi raporlanmasın.
+
+6. Tarih ve zaman denetimi: Araştırma tarihi, veri kesim zamanı ve GitHub kayıt zamanı karşılaştırılsın. Gelecekteki bir veri kesim tarihi veya henüz gerçekleşmemiş olay gerçekleşmiş gibi kullanılamasın.
